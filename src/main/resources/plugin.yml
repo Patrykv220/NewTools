@@ -1,0 +1,3 @@
+name: StageTools
+version: '${project.version}'
+main: pl.stagemc.stagetools.StageTools
